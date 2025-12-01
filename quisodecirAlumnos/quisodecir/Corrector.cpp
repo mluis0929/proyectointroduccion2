@@ -10,8 +10,8 @@
 // Limpia una palabra eliminando signos y convirtiéndola a minúsculas
 void LimpiarPalabra(const char* in, char* out)
 {
-    int i = 0;
-    for (int k = 0; in[k] != '\0' && i < TAMTOKEN - 1; k++)
+    int eliminarsignos = 0;
+    for (int k = 0; in[k] != '\0' && eliminarsignos < TAMTOKEN - 1; k++)
     {
         unsigned char ch = (unsigned char)in[k];
 
@@ -24,9 +24,9 @@ void LimpiarPalabra(const char* in, char* out)
             continue;
         }
 
-        out[i++] = (char)tolower(ch);
+        out[eliminarsignos++] = (char)tolower(ch);
     }
-    out[i] = '\0';
+    out[eliminarsignos] = '\0';
 }
 
 // Ordenamiento simple
