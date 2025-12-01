@@ -1,0 +1,65 @@
+﻿  Corrector.cpp
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(45,9): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(51,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(56,9): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(96,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(118,15): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(123,12): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(147,17): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(177,5): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(192,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(199,9): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(205,9): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(214,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(217,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(242,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(251,9): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(256,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(259,9): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(286,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(312,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(313,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\quisodecir\Corrector.cpp(314,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compilando archivo de origen "/Corrector.cpp")
+  
+  quisodecir.vcxproj -> C:\Users\ivgar\OneDrive\Escritorio\quisodecirAlumnosVisual2022\quisodecirAlumnosVisual2022\quisodecirAlumnos\Debug\quisodecir.exe
