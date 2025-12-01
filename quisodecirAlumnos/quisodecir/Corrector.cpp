@@ -6,10 +6,7 @@
 #include <cstring>
 #include <cctype>
 
-// ===============================================================
-// FUNCIONES AUXILIARES
-// ===============================================================
-
+// funciones auxiliares
 // Limpia una palabra eliminando signos y convirtiéndola a minúsculas
 void LimpiarPalabra(const char* in, char* out)
 {
@@ -32,7 +29,7 @@ void LimpiarPalabra(const char* in, char* out)
     out[i] = '\0';
 }
 
-// Ordenamiento simple (insertion sort) paralelo para palabras y estadísticas
+// Ordenamiento simple
 void OrdenarDiccionario(char palabras[][TAMTOKEN], int stats[], int n)
 {
     int i, j;
@@ -99,10 +96,7 @@ int EliminarDuplicados(char arr[][TAMTOKEN], int n)
     return j + 1;
 }
 
-// ===============================================================
-// IMPLEMENTACIÓN DE LAS FUNCIONES DEL PDF
-// ===============================================================
-
+// Funciones principales (definidas en corrector.h)
 
 void Diccionario(
     char* szNombre,
